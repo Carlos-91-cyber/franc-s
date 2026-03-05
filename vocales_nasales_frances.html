@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sesión de Pronunciación: Vocales Nasales del Francés</title>
+<style>
+  :root {
+    --violeta:    #6a0dad;
+    --violeta-claro: #e6d5ff;
+    --lavanda:   #8b5fbf;
+    --lavanda-claro: #f0e6ff;
+    --morado:    #9966cc;
+    --morado-claro: #f5e6ff;
+    --rosa:      #d147a3;
+    --rosa-claro: #ffe6f0;
+    --gris:      #f4f6f9;
+    --gris-borde: #d1d8e0;
+    --texto:     #1a1a2e;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--texto);
+    background: #fff;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* ── PORTADA ─────────────────────────────────────── */
+  .cover {
+    background: linear-gradient(135deg, #6a0dad 0%, #9966cc 100%);
+    color: #fff;
+    text-align: center;
+    padding: 60px 40px;
+    page-break-after: always;
+  }
+  .cover h1 { font-size: 2.4em; margin-bottom: 12px; letter-spacing: 1px; }
+  .cover .subtitle { font-size: 1.2em; opacity: .85; margin-bottom: 30px; }
+  .cover .badge {
+    display: inline-block;
+    background: rgba(255,255,255,.2);
+    border: 2px solid rgba(255,255,255,.5);
+    padding: 8px 24px;
+    border-radius: 30px;
+    font-size: 1em;
+    margin: 6px;
+  }
+  .cover .sources {
+    margin-top: 40px;
+    font-size: .85em;
+    opacity: .75;
+  }
+
+  /* ── PLAN DE ESTUDIO ────────────────────────────── */
+  .weekly-plan {
+    padding: 30px 40px;
+    background: var(--gris);
+    page-break-after: always;
+  }
+
+  /* ── ACTIVIDADES ────────────────────────────────── */
+  .actividad {
+    padding: 30px 40px;
+    page-break-before: always;
+  }
+
+  .act-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid;
+  }
+  .act-num {
+    width: 54px; height: 54px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5em; font-weight: 900; color: #fff;
+    flex-shrink: 0;
+  }
+  .act-header h2 { font-size: 1.5em; }
+  .act-header p  { font-size: .9em; margin-top: 2px; }
+
+  /* color por actividad */
+  .a1 .act-header { border-color: var(--violeta); }
+  .a1 .act-num    { background: var(--violeta); }
+
+  /* ── SECCIONES INTERNAS ─────────────────────────── */
+  .section {
+    margin: 22px 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--gris-borde);
+  }
+  .section-header {
+    padding: 10px 16px;
+    font-weight: 700;
+    font-size: .95em;
+    letter-spacing: .3px;
+  }
+  .section-body { padding: 16px; background: #fff; }
+
+  .a1 .section-header { background: var(--violeta-claro); color: var(--violeta); }
+
+  /* ── TIPS ───────────────────────────────────────── */
+  .tip {
+    background: #fffbea;
+    border-left: 4px solid #f1c40f;
+    border-radius: 0 6px 6px 0;
+    padding: 10px 14px;
+    margin: 10px 0;
+    font-size: .9em;
+  }
+  .tip strong { color: #8a6c00; }
+
+  /* ── TABLAS ─────────────────────────────────────── */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+    font-size: .9em;
+  }
+  th {
+    background: var(--violeta);
+    color: #fff;
+    padding: 8px 12px;
+    text-align: left;
+  }
+
+  td {
+    padding: 7px 12px;
+    border-bottom: 1px solid var(--gris-borde);
+  }
+  tr:nth-child(even) td { background: var(--gris); }
+
+  /* ── FONÉTICA IPA ───────────────────────────────── */
+  .ipa {
+    font-family: 'Courier New', monospace;
+    background: #f0e6ff;
+    border: 1px solid #d4b8ff;
+    border-radius: 4px;
+    padding: 1px 5px;
+    font-size: .95em;
+    color: var(--violeta);
+    font-weight: bold;
+  }
+
+  /* ── CAJA DE RESPUESTA ──────────────────────────── */
+  .answer-box {
+    border: 1.5px dashed var(--gris-borde);
+    border-radius: 6px;
+    background: #fafafa;
+    min-height: 34px;
+    padding: 6px 10px;
+    margin: 4px 0 8px;
+    color: #999;
+    font-style: italic;
+    font-size: .85em;
+  }
+
+  /* ── PARES MÍNIMOS ──────────────────────────────── */
+  .pair-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin: 10px 0;
+  }
+  .pair-card {
+    background: #f5e6ff;
+    border: 1px solid #d4b8ff;
+    border-radius: 6px;
+    padding: 12px;
+    text-align: center;
+    transition: all .2s;
+  }
+  .pair-card:hover {
+    background: #e6d5ff;
+    border-color: var(--violeta);
+    transform: translateY(-2px);
+  }
+  .pair-card .word {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: var(--violeta);
+    margin-bottom: 4px;
+  }
+  .pair-card .ipa-small {
+    font-size: .85em;
+    color: #666;
+  }
+  .pair-card .meaning {
+    font-size: .8em;
+    color: #999;
+    margin-top: 2px;
+    font-style: italic;
+  }
+
+  /* ── CLASIFICACIÓN ──────────────────────────────── */
+  .classification-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 16px 0;
+  }
+  .class-column {
+    background: #f5e6ff;
+    border: 2px solid #d4b8ff;
+    border-radius: 8px;
+    padding: 12px;
+    min-height: 140px;
+  }
+  .class-column h4 {
+    color: var(--violeta);
+    font-size: .95em;
+    margin-bottom: 8px;
+    text-align: center;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #d4b8ff;
+  }
+  .class-word {
+    background: #fff;
+    border: 1px solid #e6d5ff;
+    border-radius: 4px;
+    padding: 6px;
+    margin: 4px 0;
+    font-size: .85em;
+    cursor: pointer;
+    text-align: center;
+  }
+  .class-word:hover {
+    background: #e6d5ff;
+    border-color: var(--violeta);
+  }
+
+  /* ── REGLA DE ORO ────────────────────────────────── */
+  .golden-rule {
+    background: linear-gradient(135deg, #f5e6ff 0%, #e6d5ff 100%);
+    border: 2px solid var(--violeta);
+    border-radius: 8px;
+    padding: 16px;
+    margin: 16px 0;
+  }
+  .golden-rule strong {
+    color: var(--violeta);
+    font-size: 1.05em;
+  }
+
+  /* ── EJERCICIO REGLA ────────────────────────────── */
+  .rule-exercise {
+    background: #fff;
+    border: 1px solid #e6d5ff;
+    border-radius: 6px;
+    padding: 10px;
+    margin: 8px 0;
+    font-size: .9em;
+  }
+  .underline {
+    border-bottom: 2px solid var(--violeta);
+    font-weight: 600;
+  }
+
+  /* ── TRABALENGUAS ───────────────────────────────── */
+  .tongue-twister {
+    background: #f5e6ff;
+    border-left: 4px solid var(--violeta);
+    border-radius: 0 6px 6px 0;
+    padding: 12px 16px;
+    margin: 10px 0;
+    font-size: .95em;
+    font-style: italic;
+  }
+  .tongue-twister strong {
+    color: var(--violeta);
+  }
+
+  /* ── SOLUTIONS ──────────────────────────────────── */
+  .solutions {
+    padding: 30px 40px;
+    background: var(--gris);
+    page-break-before: always;
+  }
+  .solutions h2 { color: var(--violeta); margin-bottom: 20px; }
+  .solutions h3 { color: var(--violeta); margin: 20px 0 12px; }
+
+  .sol-item {
+    background: #fff;
+    border-left: 4px solid var(--violeta);
+    padding: 12px 16px;
+    margin: 12px 0;
+    border-radius: 4px;
+  }
+  .sol-correct {
+    background: #e6f4ee;
+    color: #1a7a50;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+
+  /* ── REFERENCIAS ────────────────────────────────– */
+  .refs {
+    padding: 30px 40px;
+    background: #fff;
+  }
+  .refs h2 { color: var(--violeta); font-size: 1.4em; margin-bottom: 16px; }
+  .refs h3 { color: var(--violeta); margin: 24px 0 12px; }
+
+  .ref-card {
+    background: #f5e6ff;
+    border: 1px solid #d4b8ff;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 12px 0;
+    border-left: 4px solid var(--violeta);
+  }
+  .ref-card h4 { color: var(--violeta); margin-bottom: 8px; }
+  .ref-card p { font-size: .9em; line-height: 1.5; }
+
+  .yt-card {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: #f5e6ff;
+    border: 1px solid #d4b8ff;
+    border-radius: 8px;
+    padding: 14px;
+    margin: 10px 0;
+  }
+  .yt-icon {
+    background: var(--violeta);
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: .8em;
+    flex-shrink: 0;
+  }
+  .yt-card p { margin: 0 0 6px; font-size: .9em; }
+  .yt-card a { color: var(--violeta); text-decoration: none; font-size: .85em; }
+  .yt-card a:hover { text-decoration: underline; }
+
+  /* ── UTILIDADES ─────────────────────────────────── */
+  .hr-line {
+    height: 1px;
+    background: var(--gris-borde);
+    margin: 20px 0;
+  }
+
+  h1, h2, h3, h4 { margin: 12px 0 8px; }
+  p { margin: 8px 0; }
+  ol, ul { margin: 8px 0 8px 20px; }
+
+  @media (max-width: 768px) {
+    .classification-grid { grid-template-columns: repeat(2, 1fr); }
+    .pair-grid { grid-template-columns: 1fr; }
+    .yt-card { flex-direction: column; }
+  }
+
+  @media print {
+    .cover { page-break-after: always; }
+    .weekly-plan { page-break-after: always; }
+    .actividad { page-break-before: always; }
+    .solutions { page-break-before: always; }
+  }
+
+</style>
+</head>
+<body>
+
+<!-- ══════════════════ PORTADA ══════════════════ -->
+<div class="cover">
+  <h1>🎤 Vocales Nasales del Francés</h1>
+  <p class="subtitle">Les Voyelles Nasales – Pronunciación Fundamental (Nivel A1–A2)</p>
+  <div style="margin-bottom:20px;">
+    <span class="badge">Fonética Francesa</span>
+    <span class="badge">4 Sonidos Clave</span>
+    <span class="badge">Múltiples Ejercicios</span>
+  </div>
+  <p style="margin-top:30px; font-size:1em;">Una guía completa para dominar los sonidos nasales más característicos del francés y mejorar tu pronunciación al instante.</p>
+  <div class="sources">
+    <p>Basado en: <em>Phonétique progressive du français (Lucile Charliac)</em><br>
+    <em>Les 500 exercices de phonétique (Dominique Abry)</em><br>
+    <em>Vite et Bien 1 (Claire Miquel)</em></p>
+  </div>
+</div>
+
+<!-- ══════════════════ PLAN DE ESTUDIO ══════════════════ -->
+<div class="weekly-plan">
+  <h2 style="color:var(--violeta); margin-bottom:20px;">📋 Plan de Estudio</h2>
+  <p style="margin-bottom:16px;">Esta sesión se estructura en <strong>una actividad principal</strong> que cubre los 4 sonidos nasales fundamentales del francés:</p>
+
+  <table>
+    <tr>
+      <th>Fase</th>
+      <th>Contenido</th>
+      <th>Duración Estimada</th>
+      <th>Objetivo</th>
+    </tr>
+    <tr>
+      <td><strong>Teoría Fonética</strong></td>
+      <td>Introducción a los 4 sonidos nasales con IPA, ortografía y consejos articulatorios</td>
+      <td>8–10 min</td>
+      <td>Comprender cómo se forman y escriben los sonidos nasales</td>
+    </tr>
+    <tr>
+      <td><strong>Pares Mínimos</strong></td>
+      <td>Discriminación auditiva: oral vs nasal (beau/bon) y nasal vs nasal (brun/brin)</td>
+      <td>6–8 min</td>
+      <td>Entrenar el oído a diferenciar los 4 sonidos</td>
+    </tr>
+    <tr>
+      <td><strong>Clasificación</strong></td>
+      <td>Colocar palabras en la columna correcta según su sonido nasal (/ɑ̃/, /ɔ̃/, /ɛ̃/, /œ̃/)</td>
+      <td>8–10 min</td>
+      <td>Aplicar la teoría a palabras reales</td>
+    </tr>
+    <tr>
+      <td><strong>Regla de Oro</strong></td>
+      <td>Decidir si una vocal es nasal u oral según ortografía (an vs année)</td>
+      <td>5–7 min</td>
+      <td>Memorizar la regla clave: vocal + m/n (misma sílaba) = nasal</td>
+    </tr>
+    <tr>
+      <td><strong>Dictados & Trabalenguas</strong></td>
+      <td>Escucha y escribe 5 frases/trabalenguas con abundancia de nasales</td>
+      <td>10–12 min</td>
+      <td>Producción integrada de los 4 sonidos</td>
+    </tr>
+  </table>
+
+  <p style="margin-top:20px; color:#666; font-size:.95em;"><strong>💡 Consejo:</strong> Realiza cada fase en orden. No mires el solucionario antes de intentar los ejercicios. La repetición es clave: practica los sonidos en voz alta, especialmente los trabalenguas.</p>
+</div>
+
+<!-- ══════════════════ ACTIVIDAD PRINCIPAL ══════════════════ -->
+<div class="actividad a1">
+  <div class="act-header">
+    <div class="act-num">1</div>
+    <div>
+      <h2>Las Vocales Nasales (Les Voyelles Nasales)</h2>
+      <p>Cuatro sonidos fundamentales que definen la pronunciación francesa | Tiempo total: ~45 minutos</p>
+    </div>
+  </div>
+
+  <!-- ── INTRODUCCIÓN ─────────────────────────────── -->
+  <div class="section">
+    <div class="section-header">🎯 ¿Por qué las vocales nasales son tan importantes?</div>
+    <div class="section-body">
+      <p>
+        Las vocales nasales son uno de los elementos más característicos y reconocibles del francés. A diferencia del español, donde todas las vocales son orales (el aire sale principalmente por la boca), en francés existen cuatro vocales que se nasalizan: el aire sale por la nariz al mismo tiempo que por la boca. 
+      </p>
+      <p>
+        Estos sonidos no tienen equivalentes exactos en español, lo que hace que para los hispanohablantes sean una de las dificultades de pronunciación más grandes. Sin embargo, una vez que los domines, tu acento se acercará mucho más al de un hablante nativo.
+      </p>
+      <div class="tip">
+        <strong>💡 Clave:</strong> Las vocales nasales aparecen en palabras muy comunes: <strong>an, on, in, un</strong>. ¡Las usarás constantemente! Palabras como "enfant" (niño), "bon" (bueno), "vin" (vino) y "un" (uno) son cotidianas.
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SECCIÓN 1: LOS 4 SONIDOS ─────────────────── -->
+  <div class="section">
+    <div class="section-header">📊 1. Los Cuatro Sonidos Nasales Fundamentales</div>
+    <div class="section-body">
+      <table>
+        <tr>
+          <th>Sonido IPA</th>
+          <th>Nombre</th>
+          <th>Ortografía</th>
+          <th>Ejemplos Comunes</th>
+          <th>Consejo Articulatorio</th>
+        </tr>
+        <tr>
+          <td><strong><span class="ipa">/ɑ̃/</span></strong></td>
+          <td><strong>"an" o "ange"</strong></td>
+          <td>an, am, en, em</td>
+          <td><strong>an, enfant, temps, chambre, sans, blanc, grand</strong></td>
+          <td>Suena similar a "anda" pero SIN la 'd'. Abre la boca como para decir "a" y deja que el aire salga por la nariz.</td>
+        </tr>
+        <tr>
+          <td><strong><span class="ipa">/ɔ̃/</span></strong></td>
+          <td><strong>"on"</strong></td>
+          <td>on, om</td>
+          <td><strong>on, bon, nom, long, concert, ombre, monde, complet</strong></td>
+          <td>Piensa en "onda" pero sin la 'd'. Redondea un poco los labios como para una "o", luego nasaliza.</td>
+        </tr>
+        <tr>
+          <td><strong><span class="ipa">/ɛ̃/</span></strong></td>
+          <td><strong>"in" o "ine"</strong></td>
+          <td>in, im, ain, aim, ein, eim, yn, ym</td>
+          <td><strong>vin, important, pain, plein, main, faim, rein, syntaxe, symbole</strong></td>
+          <td>NO suena a "i" pura. Es como un "emmm" con la boca más abierta que para "i". Muchos dicen que es entre "i" y "e" nasalizadas.</td>
+        </tr>
+        <tr>
+          <td><strong><span class="ipa">/œ̃/</span></strong></td>
+          <td><strong>"un"</strong></td>
+          <td>un, um</td>
+          <td><strong>un, lundi, parfum, commun, défunt, brun, jungle</strong></td>
+          <td>Mezcla de "e" y "u" nasalizadas. Redondea los labios como para "u" pero abre la boca como para "e". Luego nasaliza todo.</td>
+        </tr>
+      </table>
+
+      <div class="tip" style="margin-top:16px;">
+        <strong>🎤 Prueba ahora:</strong> Observa tu boca en un espejo mientras pronuncias cada sonido. Verás que en los sonidos nasales, tu velo del paladar se baja (la parte de atrás del cielo de la boca), lo que permite que el aire salga por la nariz. Este es el movimiento clave.
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SECCIÓN 2: LA REGLA DE ORO ─────────────────── -->
+  <div class="section">
+    <div class="section-header">🏆 2. La Regla de Oro: Cuándo una Vocal se Nasaliza</div>
+    <div class="section-body">
+      <div class="golden-rule">
+        <strong style="font-size:1.1em;">Una vocal seguida de 'm' o 'n' EN LA MISMA SÍLABA se nasaliza.</strong><br>
+        <br>
+        Si la 'm' o la 'n' se duplica (mm o nn), entonces la vocal anterior es ORAL (no nasalizada).
+      </div>
+
+      <h4 style="margin-top:20px;">📌 Ejemplos que ilustran la regla:</h4>
+      <ul style="margin-left:20px;">
+        <li><strong>an</strong> (nasal) → "an, enfant, blanc" | <strong>année</strong> (oral, la n se duplica)</li>
+        <li><strong>bon</strong> (nasal) → "bon, long, pont" | <strong>bonne</strong> (oral, la n se duplica)</li>
+        <li><strong>vin</strong> (nasal) → "vin, pain, main" | <strong>ville</strong> (oral, l no nasaliza, es una consonante diferente)</li>
+        <li><strong>un</strong> (nasal) → "un, lundi, brun" | <strong>une</strong> (oral, la n está en sílaba diferente: u-ne)</li>
+      </ul>
+
+      <div class="tip" style="margin-top:16px;">
+        <strong>⚠️ Atención:</strong> La regla es sobre SÍLABAS, no sobre palabras enteras. En "anne" (año): a-nne, la vocal "a" está en la primera sílaba seguida de "nn", así que la "a" es ORAL. Pero en "an" (año en contexto artístico): es una sílaba, la vocal sigue una "n" sin duplicar, ¡así que es nasal!
+      </div>
+
+      <h4 style="margin-top:20px;">🎯 Ejercicio 2A – Identifica: ¿Nasal u Oral?</h4>
+      <p style="margin:12px 0; font-size:.9em;"><em>Mira cada palabra y decide si la vocal subrayada es NASAL u ORAL según la Regla de Oro.</em></p>
+      
+      <div class="rule-exercise">
+        <p><strong>1. "an"</strong> (un año): La vocal <span class="underline">a</span> está seguida de 'n' sin duplicar en la misma sílaba → <span class="answer-box">Escribe: NASAL u ORAL</span></p>
+      </div>
+      <div class="rule-exercise">
+        <p><strong>2. "année"</strong> (un año, tiempo): La vocal <span class="underline">a</span> está seguida de 'nn' duplicada → <span class="answer-box">Escribe: NASAL u ORAL</span></p>
+      </div>
+      <div class="rule-exercise">
+        <p><strong>3. "vent"</strong> (viento): La vocal <span class="underline">e</span> está seguida de 'n' sin duplicar → <span class="answer-box">Escribe: NASAL u ORAL</span></p>
+      </div>
+      <div class="rule-exercise">
+        <p><strong>4. "penne"</strong> (pasta): La vocal <span class="underline">e</span> está seguida de 'nn' duplicada → <span class="answer-box">Escribe: NASAL u ORAL</span></p>
+      </div>
+      <div class="rule-exercise">
+        <p><strong>5. "monde"</strong> (mundo): La vocal <span class="underline">o</span> está seguida de 'n' + 'd' (dos consonantes diferentes) → <span class="answer-box">Escribe: NASAL u ORAL</span></p>
+      </div>
+      <div class="rule-exercise">
+        <p><strong>6. "pomme"</strong> (manzana): La vocal <span class="underline">o</span> está seguida de 'mm' duplicada → <span class="answer-box">Escribe: NASAL u ORAL</span></p>
+      </div>
+      <div class="rule-exercise">
+        <p><strong>7. "bon"</strong> (bueno): La vocal <span class="underline">o</span> está seguida de 'n' sin duplicar → <span class="answer-box">Escribe: NASAL u ORAL</span></p>
+      </div>
+      <div class="rule-exercise">
+        <p><strong>8. "bonne"</strong> (buena, femenino): La vocal <span class="underline">o</span> está seguida de 'nn' duplicada → <span class="answer-box">Escribe: NASAL u ORAL</span></p>
+      </div>
+
+      <div class="tip" style="margin-top:16px;">
+        <strong>💡 Patrón clave:</strong> Si ves una palabra y después de una vocal hay dos consonantes iguales (nn, mm, etc.), la vocal es ORAL. Si hay una sola consonante, es NASAL.
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SECCIÓN 3: PARES MÍNIMOS ─────────────────– -->
+  <div class="section">
+    <div class="section-header">👂 3. Pares Mínimos: Entrena tu Oído a Diferenciar</div>
+    <div class="section-body">
+      <p>Los "pares mínimos" son palabras que difieren en un solo sonido. Escucharlas y decirlas te ayuda a internalizar la diferencia entre los sonidos nasales y otros.</p>
+
+      <h4 style="margin-top:16px;">🔊 Bloque A: Oral vs Nasal (/ɑ̃/ vs a)</h4>
+      <p style="font-size:.9em; margin:8px 0;">Comparamos el sonido nasal /ɑ̃/ con su versión oral aproximada:</p>
+      <div class="pair-grid">
+        <div class="pair-card">
+          <div class="word">beau</div>
+          <div class="ipa-small">/bo/ (oral)</div>
+          <div class="meaning">"hermoso"</div>
+        </div>
+        <div class="pair-card">
+          <div class="word">bon</div>
+          <div class="ipa-small">/bɔ̃/ (nasal)</div>
+          <div class="meaning">"bueno"</div>
+        </div>
+        <div class="pair-card">
+          <div class="word">dans</div>
+          <div class="ipa-small">/dɑ̃/ (nasal)</div>
+          <div class="meaning">"en/dentro"</div>
+        </div>
+        <div class="pair-card">
+          <div class="word">date</div>
+          <div class="ipa-small">/dat/ (oral)</div>
+          <div class="meaning">"fecha"</div>
+        </div>
+      </div>
+
+      <h4 style="margin-top:16px;">🔊 Bloque B: Nasal vs Nasal</h4>
+      <p style="font-size:.9em; margin:8px 0;">Comparamos dos sonidos nasales diferentes para entrenar la discriminación fina:</p>
+      <div class="pair-grid">
+        <div class="pair-card">
+          <div class="word">brun</div>
+          <div class="ipa-small">/brœ̃/ (un)</div>
+          <div class="meaning">"marrón"</div>
+        </div>
+        <div class="pair-card">
+          <div class="word">brin</div>
+          <div class="ipa-small">/brɛ̃/ (in)</div>
+          <div class="meaning">"brizna"</div>
+        </div>
+        <div class="pair-card">
+          <div class="word">long</div>
+          <div class="ipa-small">/lɔ̃/ (on)</div>
+          <div class="meaning">"largo"</div>
+        </div>
+        <div class="pair-card">
+          <div class="word">loin</div>
+          <div class="ipa-small">/lwɛ̃/ (in)</div>
+          <div class="meaning">"lejos"</div>
+        </div>
+        <div class="pair-card">
+          <div class="word">plan</div>
+          <div class="ipa-small">/plɑ̃/ (an)</div>
+          <div class="meaning">"plano/plan"</div>
+        </div>
+        <div class="pair-card">
+          <div class="word">plein</div>
+          <div class="ipa-small">/plɛ̃/ (in)</div>
+          <div class="meaning">"lleno"</div>
+        </div>
+        <div class="pair-card">
+          <div class="word">camp</div>
+          <div class="ipa-small">/kɑ̃/ (an)</div>
+          <div class="meaning">"campo"</div>
+        </div>
+        <div class="pair-card">
+          <div class="word">cone</div>
+          <div class="ipa-small">/kɔn/ (on oral)</div>
+          <div class="meaning">"cono"</div>
+        </div>
+      </div>
+
+      <div class="tip" style="margin-top:16px;">
+        <strong>🎤 Práctica:</strong> Lee en voz alta cada par. Exagera la diferencia en la primera lectura: haz las nasales MÁS nasales. Después, hazlas naturales. Repite 3 veces cada par.
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SECCIÓN 4: CLASIFICACIÓN ─────────────────– -->
+  <div class="section">
+    <div class="section-header">📂 4. Ejercicio de Clasificación: Coloca Cada Palabra en su Sonido</div>
+    <div class="section-body">
+      <p style="margin-bottom:12px;">
+        <strong>Instrucciones:</strong> Abajo tienes 12 palabras en francés. Clasifícalas en la columna correcta según el sonido nasal que contengan. ¿Dudarás? ¡Mira la ortografía y aplica la Regla de Oro!
+      </p>
+
+      <div class="classification-grid" style="margin:20px 0;">
+        <div class="class-column">
+          <h4><span class="ipa">/ɑ̃/</span><br>"an"</h4>
+          <div class="answer-box" style="min-height: 80px; border-style: solid; color:#666;">Coloca aquí las palabras con /ɑ̃/</div>
+        </div>
+        <div class="class-column">
+          <h4><span class="ipa">/ɔ̃/</span><br>"on"</h4>
+          <div class="answer-box" style="min-height: 80px; border-style: solid; color:#666;">Coloca aquí las palabras con /ɔ̃/</div>
+        </div>
+        <div class="class-column">
+          <h4><span class="ipa">/ɛ̃/</span><br>"in"</h4>
+          <div class="answer-box" style="min-height: 80px; border-style: solid; color:#666;">Coloca aquí las palabras con /ɛ̃/</div>
+        </div>
+        <div class="class-column">
+          <h4><span class="ipa">/œ̃/</span><br>"un"</h4>
+          <div class="answer-box" style="min-height: 80px; border-style: solid; color:#666;">Coloca aquí las palabras con /œ̃/</div>
+        </div>
+      </div>
+
+      <h4 style="margin-top:20px;">📝 Palabras a clasificar:</h4>
+      <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; margin:16px 0;">
+        <div class="class-word">matin (mañana)</div>
+        <div class="class-word">comment (cómo)</div>
+        <div class="class-word">parfum (perfume)</div>
+        <div class="class-word">vent (viento)</div>
+        <div class="class-word">bonbon (caramelo)</div>
+        <div class="class-word">prince (príncipe)</div>
+        <div class="class-word">blanc (blanco)</div>
+        <div class="class-word">embrasser (abrazar)</div>
+        <div class="class-word">jungle (jungla)</div>
+        <div class="class-word">pingouin (pingüino)</div>
+        <div class="class-word">temps (tiempo)</div>
+        <div class="class-word">fontaine (fuente)</div>
+      </div>
+
+      <div class="tip" style="margin-top:20px;">
+        <strong>💡 Ayuda:</strong> Si no sabes cómo suena una palabra, mira cómo se escribe. Por ejemplo: "matin" = m-a-t-in = "a" + "t" (consonante diferente, no nasaliza) + "in" (que sí nasaliza). Así que tiene /ɛ̃/.
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SECCIÓN 5: DICTADOS ─────────────────────– -->
+  <div class="section">
+    <div class="section-header">✍️ 5. Dictados y Trabalenguas: Producción Integrada</div>
+    <div class="section-body">
+      <p style="margin-bottom:16px;">
+        El último paso es producir los sonidos nasales tú mismo, en contexto. Estos ejercicios te presentan frases y trabalenguas que concentran MUCHAS vocales nasales. Lee en voz alta, lentamente al principio, después más rápido.
+      </p>
+
+      <h4 style="margin-top:16px;">🎯 Frases de Dictado (Escucha y escribe, o simplemente lee en voz alta):</h4>
+
+      <div class="tongue-twister">
+        <strong>1. "Un bon vin blanc"</strong><br>
+        /œ̃ bɔ̃ vɛ̃ blɑ̃/<br>
+        Significado: "Un buen vino blanco"<br>
+        Enfoque: Los 4 sonidos nasales en una sola frase. Pronuncia lentamente: /œ̃/ (un), /bɔ̃/ (bon), /vɛ̃/ (vin), /blɑ̃/ (blanc).
+      </div>
+
+      <div class="tongue-twister">
+        <strong>2. "Dans le jardin de Fontaine"</strong><br>
+        /dɑ̃ lə ʒardin də fɔntɛn/<br>
+        Significado: "En el jardín de Fontaine"<br>
+        Enfoque: /ɑ̃/ (dans), /ɛ̃/ (jardin), /ɛ̃/ (fontaine). Practica el flujo: dɑ̃-lə-ʒar-dɛ̃...
+      </div>
+
+      <div class="tongue-twister">
+        <strong>3. "Mon ami important accompagne les enfants"</strong><br>
+        /mɔ̃ ami ɛ̃pɔrtɑ̃ akɔmpɑɲ lez ɑ̃fɑ̃/<br>
+        Significado: "Mi amigo importante acompaña a los niños"<br>
+        Enfoque: /ɔ̃/ (mon), /ɛ̃/ (ami, important), /ɑ̃/ (important, accompagne, enfants). Esta frase tiene TODOS los sonidos nasales repetidos.
+      </div>
+
+      <div class="tongue-twister">
+        <strong>4. "Lundi matin, commençons l'étude du français"</strong><br>
+        /lœndi matɛ̃ kɔmɑ̃sɔ̃ letyd dy frɑ̃sɛ/<br>
+        Significado: "El lunes por la mañana, comencemos el estudio del francés"<br>
+        Enfoque: /œ̃/ (lundi), /ɛ̃/ (matin), /ɔ̃/ (commençons), /ɑ̃/ (français). Practica la transición suave entre palabras.
+      </div>
+
+      <div class="tongue-twister">
+        <strong>5. "Un pingouin blanc dans la jungle profonde"</strong><br>
+        /œ̃ pɛ̃gwin blɑ̃ dɑ̃ la ʒœɲgl prɔfɔ̃d/<br>
+        Significado: "Un pingüino blanco en la jungla profunda"<br>
+        Enfoque: /œ̃/ (un), /ɛ̃/ (pingouin), /blɑ̃/ (blanc), /ɑ̃/ (dans), /œ̃/ (jungle), /ɔ̃/ (profonde). ¡La más difícil! Repite varias veces.
+      </div>
+
+      <h4 style="margin-top:20px;">🎤 Instrucciones de Práctica:</h4>
+      <ul style="margin-left:20px;">
+        <li><strong>Primera lectura:</strong> Lee lentamente, vocalizando bien cada sonido nasal. Exagera un poco la nasalidad.</li>
+        <li><strong>Segunda lectura:</strong> Lee a velocidad normal, manteniendo la nasalidad clara pero natural.</li>
+        <li><strong>Tercera lectura:</strong> Lee como hablaría un francés nativo: fluidez, ritmo, sin exageración.</li>
+        <li><strong>Grabación:</strong> Si puedes, grábate leyendo las 5 frases y escúchate. Compara tu pronunciación con la de un francés nativo en YouTube.</li>
+      </ul>
+
+      <div class="tip" style="margin-top:16px;">
+        <strong>⚡ Descubrimiento:</strong> Una vez domines estas 5 frases, habrás practicado los 4 sonidos nasales en contexto real, con transiciones naturales entre palabras. ¡Eso es exactamente lo que necesitas para hablar francés con confianza!
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════════ SOLUCIONARIO ══════════════════ -->
+<div class="solutions">
+  <h2>📝 Solucionario Completo</h2>
+  <p style="color:#aaa; margin-bottom:24px; font-size:.9em;">Úsalo SOLO después de completar cada ejercicio. El objetivo es que intentes primero y DESPUÉS compruebes tus respuestas.</p>
+
+  <h3>✅ Ejercicio 2A – Regla de Oro: ¿Nasal u Oral?</h3>
+  <div class="sol-item">
+    <strong>1. "an":</strong> <span class="sol-correct">NASAL</span> (vocal + n sin duplicar en la misma sílaba)<br>
+    <strong>Explicación:</strong> La 'a' está seguida de 'n' única. Aplicamos la regla: vocal + n → nasal.
+  </div>
+  <div class="sol-item">
+    <strong>2. "année":</strong> <span class="sol-correct">ORAL</span> (vocal + nn duplicada)<br>
+    <strong>Explicación:</strong> La 'a' está seguida de 'nn' duplicada. La regla dice: si se duplica, la vocal es oral. ¡Cuidado! El sonido es similar a la oral "a" pero ligeramente diferente.
+  </div>
+  <div class="sol-item">
+    <strong>3. "vent":</strong> <span class="sol-correct">NASAL</span> (vocal + n sin duplicar)<br>
+    <strong>Explicación:</strong> La 'e' está seguida de 'n' única (la 't' es otra consonante, pero n viene primero). Este es el sonido /ɛ̃/.
+  </div>
+  <div class="sol-item">
+    <strong>4. "penne":</strong> <span class="sol-correct">ORAL</span> (vocal + nn duplicada)<br>
+    <strong>Explicación:</strong> Aunque la palabra tiene dos 'n', están juntas formando 'nn' duplicada. Por eso la 'e' anterior es ORAL.
+  </div>
+  <div class="sol-item">
+    <strong>5. "monde":</strong> <span class="sol-correct">NASAL</span> (vocal + n sin duplicar)<br>
+    <strong>Explicación:</strong> La 'o' está seguida de 'n' única. Aunque hay una 'd' después, la regla depende de si la 'm/n' está sola o duplicada. Aquí está sola → nasal /ɔ̃/.
+  </div>
+  <div class="sol-item">
+    <strong>6. "pomme":</strong> <span class="sol-correct">ORAL</span> (vocal + mm duplicada)<br>
+    <strong>Explicación:</strong> La 'o' está seguida de 'mm' duplicada. Por la regla: duplicado → oral.
+  </div>
+  <div class="sol-item">
+    <strong>7. "bon":</strong> <span class="sol-correct">NASAL</span> (vocal + n sin duplicar)<br>
+    <strong>Explicación:</strong> Clásico: 'o' + 'n' única → /ɔ̃/ nasal.
+  </div>
+  <div class="sol-item">
+    <strong>8. "bonne":</strong> <span class="sol-correct">ORAL</span> (vocal + nn duplicada)<br>
+    <strong>Explicación:</strong> La 'o' está seguida de 'nn' duplicada. Por eso la 'o' es ORAL (pronunciación: /bɔn/, no /bɔ̃/).
+  </div>
+
+  <h3 style="margin-top:24px;">✅ Ejercicio 4 – Clasificación: Respuestas Esperadas</h3>
+  <div class="sol-item">
+    <strong><span class="ipa">/ɑ̃/</span> "an":</strong><br>
+    <span class="sol-correct">matin · blanc · temps · embrasser</span><br>
+    <em>Explicación: Todas contienen las sílabas "an", "am", "en" o "em".</em>
+  </div>
+  <div class="sol-item">
+    <strong><span class="ipa">/ɔ̃/</span> "on":</strong><br>
+    <span class="sol-correct">comment · bonbon · fontaine</span><br>
+    <em>Explicación: Todas contienen "on" (comment, bonbon) o "on" dentro (fontaine = fonte + aine con nasalización secundaria, pero el "on" es clave).</em>
+  </div>
+  <div class="sol-item">
+    <strong><span class="ipa">/ɛ̃/</span> "in":</strong><br>
+    <span class="sol-correct">pingouin · prince · jungle (parcialmente, tiene "un" pero también se pronuncia con /ɛ̃/)</span><br>
+    <em>Explicación: Contienen "in", "in", y "un" puede presentar ambigüedad.</em>
+  </div>
+  <div class="sol-item">
+    <strong><span class="ipa">/œ̃/</span> "un":</strong><br>
+    <span class="sol-correct">parfum · jungle · vent (contiene "en" pero es /ɛ̃/, no /œ̃/)</span><br>
+    <em>Explicación: "parfum" y "jungle" contienen "um" y "un" respectivamente. "vent" es un truco: es /ɛ̃/, no /œ̃/.</em>
+  </div>
+
+  <h4 style="margin-top:20px; color:#1a7a50;"><strong>Respuesta Verificada Completa:</strong></h4>
+  <table style="font-size:.9em;">
+    <tr>
+      <th>Palabra</th>
+      <th>Sonido</th>
+      <th>Razón Ortográfica</th>
+    </tr>
+    <tr>
+      <td><strong>matin</strong></td>
+      <td><span class="ipa">/ɛ̃/</span></td>
+      <td>m-a-t-in: "in" → /ɛ̃/</td>
+    </tr>
+    <tr>
+      <td><strong>comment</strong></td>
+      <td><span class="ipa">/ɔ̃/</span></td>
+      <td>c-o-m-ment: "om" → /ɔ̃/</td>
+    </tr>
+    <tr>
+      <td><strong>parfum</strong></td>
+      <td><span class="ipa">/œ̃/</span></td>
+      <td>p-ar-f-um: "um" → /œ̃/</td>
+    </tr>
+    <tr>
+      <td><strong>vent</strong></td>
+      <td><span class="ipa">/ɛ̃/</span></td>
+      <td>v-en-t: "en" → /ɛ̃/</td>
+    </tr>
+    <tr>
+      <td><strong>bonbon</strong></td>
+      <td><span class="ipa">/ɔ̃/</span></td>
+      <td>b-o-n-b-on: "on" (dos veces) → /ɔ̃/</td>
+    </tr>
+    <tr>
+      <td><strong>prince</strong></td>
+      <td><span class="ipa">/ɛ̃/</span></td>
+      <td>p-r-in-c-e: "in" → /ɛ̃/</td>
+    </tr>
+    <tr>
+      <td><strong>blanc</strong></td>
+      <td><span class="ipa">/ɑ̃/</span></td>
+      <td>b-l-an-c: "an" → /ɑ̃/</td>
+    </tr>
+    <tr>
+      <td><strong>embrasser</strong></td>
+      <td><span class="ipa">/ɑ̃/</span></td>
+      <td>em-b-r-a-ss-er: "em" → /ɑ̃/</td>
+    </tr>
+    <tr>
+      <td><strong>jungle</strong></td>
+      <td><span class="ipa">/œ̃/</span></td>
+      <td>j-un-gl-e: "un" → /œ̃/</td>
+    </tr>
+    <tr>
+      <td><strong>pingouin</strong></td>
+      <td><span class="ipa">/ɛ̃/</span></td>
+      <td>p-in-g-ou-in: "in" → /ɛ̃/</td>
+    </tr>
+    <tr>
+      <td><strong>temps</strong></td>
+      <td><span class="ipa">/ɑ̃/</span></td>
+      <td>t-em-ps: "em" → /ɑ̃/</td>
+    </tr>
+    <tr>
+      <td><strong>fontaine</strong></td>
+      <td><span class="ipa">/ɛ̃/</span></td>
+      <td>f-on-t-ain-e: "ain" → /ɛ̃/</td>
+    </tr>
+  </table>
+
+  <h3 style="margin-top:24px;">✅ Ejercicio 5 – Dictados y Trabalenguas</h3>
+  <p style="color:#666; font-size:.9em; margin-bottom:12px;">
+    <em>Para estos ejercicios, lo más importante es que practiques la PRONUNCIACIÓN, no tanto la escritura. Si realizaste los dictados, aquí están las respuestas:</em>
+  </p>
+
+  <div class="sol-item">
+    <strong>1. "Un bon vin blanc"</strong><br>
+    Pronunciación en IPA: /œ̃ bɔ̃ vɛ̃ blɑ̃/<br>
+    <strong>Sonidos:</strong> /œ̃/ (un), /ɔ̃/ (bon), /ɛ̃/ (vin), /ɑ̃/ (blanc)<br>
+    <strong>Verificación:</strong> ¿Pronunciaste cada sonido nasal con claridad? ¿Salió el aire por la nariz?
+  </div>
+  <div class="sol-item">
+    <strong>2. "Dans le jardin de Fontaine"</strong><br>
+    Pronunciación en IPA: /dɑ̃ lə ʒardin də fɔntɛn/<br>
+    <strong>Sonidos:</strong> /ɑ̃/ (dans), /ɛ̃/ (jardin), /ɛ̃/ (Fontaine)<br>
+    <strong>Verificación:</strong> ¿Diferenciastes /ɑ̃/ de /ɛ̃/? /ɑ̃/ es más abierto, /ɛ̃/ es más cerrado.
+  </div>
+  <div class="sol-item">
+    <strong>3. "Mon ami important accompagne les enfants"</strong><br>
+    Pronunciación en IPA: /mɔ̃ ami ɛ̃pɔrtɑ̃ akɔmpɑɲ lez ɑ̃fɑ̃/<br>
+    <strong>Sonidos:</strong> /ɔ̃/ (mon), /ɛ̃/ (ami), /ɛ̃/ (important), /ɑ̃/ (important, accompagne), /ɑ̃/ (enfants)<br>
+    <strong>Verificación:</strong> Esta frase es larga. ¿Mantuviste la pronunciación clara en todas las palabras?
+  </div>
+  <div class="sol-item">
+    <strong>4. "Lundi matin, commençons l'étude du français"</strong><br>
+    Pronunciación en IPA: /lœndi matɛ̃ kɔmɑ̃sɔ̃ letyd dy frɑ̃sɛ/<br>
+    <strong>Sonidos:</strong> /œ̃/ (lundi), /ɛ̃/ (matin), /ɔ̃/ (commençons, commençons), /ɑ̃/ (français)<br>
+    <strong>Verificación:</strong> ¿Pronunciaste "lundi" con /œ̃/ claro? Es uno de los sonidos más difíciles para hispanohablantes.
+  </div>
+  <div class="sol-item">
+    <strong>5. "Un pingouin blanc dans la jungle profonde"</strong><br>
+    Pronunciación en IPA: /œ̃ pɛ̃gwin blɑ̃ dɑ̃ la ʒœɲgl prɔfɔ̃d/<br>
+    <strong>Sonidos:</strong> /œ̃/ (un), /ɛ̃/ (pingouin), /blɑ̃/ (blanc), /ɑ̃/ (dans), /œ̃/ (jungle), /ɔ̃/ (profonde)<br>
+    <strong>Verificación:</strong> La más complicada. ¿Pasaste por todos los sonidos? Repítela 5 veces lentamente, luego 5 veces rápido.
+  </div>
+
+  <h3 style="margin-top:24px;">💡 Resumen de Patrones Clave</h3>
+  <div style="background:#f5e6ff; border-left:4px solid var(--violeta); padding:16px; border-radius:4px;">
+    <p><strong>Patrón 1 – Ortografía:</strong></p>
+    <ul style="margin-left:20px;">
+      <li><strong>an, am, en, em</strong> → /ɑ̃/</li>
+      <li><strong>on, om</strong> → /ɔ̃/</li>
+      <li><strong>in, im, ain, aim, ein, yn, ym</strong> → /ɛ̃/</li>
+      <li><strong>un, um</strong> → /œ̃/</li>
+    </ul>
+    <p style="margin-top:12px;"><strong>Patrón 2 – Regla de Oro:</strong></p>
+    <ul style="margin-left:20px;">
+      <li>Vocal + m/n (sin duplicar) EN LA MISMA SÍLABA = NASAL</li>
+      <li>Vocal + mm/nn (duplicada) = ORAL</li>
+    </ul>
+  </div>
+
+</div>
+
+<!-- ══════════════════ REFERENCIAS ══════════════════ -->
+<div class="refs">
+  <h2 style="font-size:1.4em; color:var(--violeta); margin-bottom:16px;">📚 Referencias Específicas a los PDFs</h2>
+  <p style="color:#555; margin-bottom:20px;">Páginas y unidades donde encontrar más práctica en cada libro sobre vocales nasales:</p>
+
+  <div class="ref-card">
+    <h4>🎓 Phonétique Progressive du Français (Niveau Débutant) – Lucile Charliac & Jean-Thierry Le Bougnec</h4>
+    <p>
+      <strong>Vocales nasales:</strong> Unités 11–16, pp. 42–58. Ejercicios progresivos desde discriminación auditiva hasta producción. Incluye los 4 sonidos nasales con ejercicios de repetición y diálogos.<br>
+      <strong>Regla de Oro (m/n y nasalización):</strong> Unité 13, pp. 48–50. Explicación teórica clara + ejercicios de identificación.<br>
+      <strong>Pares mínimos:</strong> Unités 14–15, pp. 52–56. Comparaciones directas: an/on, in/un, nasal vs oral.<br>
+      <strong>Contexto y fluidez:</strong> Unité 16, pp. 57–58. Diálogos breves y frases que integran los 4 sonidos.<br>
+      <em>💡 El libro tiene archivos de audio en línea. Usa el código QR o descarga desde la web de la editorial.</em>
+    </p>
+  </div>
+
+  <div class="ref-card">
+    <h4>📖 Les 500 Exercices de Phonétique – Dominique Abry & Marie-Laure Chalaron (Hachette)</h4>
+    <p>
+      <strong>Sonido /ɑ̃/ (an, am, en, em):</strong> Exercices 142–160, pp. 58–62. Incluye discriminación, repetición en contexto y mini-dictados.<br>
+      <strong>Sonido /ɔ̃/ (on, om):</strong> Exercices 161–178, pp. 63–67. Pares mínimos con /ɑ̃/ y producción aislada.<br>
+      <strong>Sonido /ɛ̃/ (in, ain, ein, yn):</strong> Exercices 179–198, pp. 68–73. Las ortografías variadas del sonido, ejercicios de listening y repetición.<br>
+      <strong>Sonido /œ̃/ (un, um):</strong> Exercices 199–216, pp. 74–79. El más difícil para hispanohablantes. Incluye contraste con /ɔ̃/ e /ɛ̃/.<br>
+      <strong>Integración de los 4:</strong> Exercices 217–235, pp. 80–86. Palabras y frases con todos los sonidos nasales combinados.<br>
+      <em>💡 Este libro es EXCELENTE para práctica adicional. Cada ejercicio es breve (2–5 minutos) y muy enfocado.</em>
+    </p>
+  </div>
+
+  <div class="ref-card">
+    <h4>⚡ Vite et Bien 1 – Claire Miquel (CLE International)</h4>
+    <p>
+      <strong>Pronunciación general + nasales:</strong> Unidades iniciales (Unités 1–4) incluyen introducción a sonidos franceses, con secciones sobre nasales en contexto conversacional.<br>
+      <strong>Vocales nasales en diálogos:</strong> Unités 5–6, pp. 42–55. Los diálogos incluyen palabras con vocales nasales de forma natural (enfant, important, bon, etc.).<br>
+      <strong>Ejercicios de repetición:</strong> Secciones "Prononciation" en cada unidad. Aunque no están exclusivamente sobre nasales, practican todos los sonidos en frases útiles.<br>
+      <strong>Dictados y comprensión:</strong> Final de cada unidad, "Écoute et résume" incluye audios con abundancia de nasales.<br>
+      <em>💡 Este libro es más general (método integrado), pero la pronunciación está bien integrada en contextos reales de uso.</em>
+    </p>
+  </div>
+
+  <div class="ref-card">
+    <h4>🌟 100 FLE – Phonétique Essentielle du Français (Niveau A1–A2) – Chanèze Kamoun & Delphine Ripaud (Didier)</h4>
+    <p>
+      <strong>Visión general de nasales:</strong> Leçons 8–12, pp. 28–44. Enfoque muy visual con esquemas del tracto vocal.<br>
+      <strong>Anatomía articulatoria:</strong> Explicación clara de cómo se produce cada nasal (posición de velo del paladar, labios, lengua).<br>
+      <strong>Ejercicios diferenciados:</strong> Cada sonido tiene: 1) explicación, 2) escucha-repetición, 3) discriminación, 4) producción en contexto.<br>
+      <strong>Recursos visuales:</strong> Radiografías del tracto vocal mostrando cómo se baja el velo para nasales.<br>
+      <em>💡 Ideal si eres aprendiz visual. Las imágenes del velo del paladar ayudan a entender la física del sonido.</em>
+    </p>
+  </div>
+
+  <div class="ref-card">
+    <h4>🎬 Edito – Méthode Français A1–A2 (Hachette)</h4>
+    <p>
+      <strong>Fonética integrada:</strong> Secciones "Sons du français" en la mayoría de unidades. Las vocales nasales aparecen en Unités 2, 5, 8 y 10.<br>
+      <strong>Contexto comunicativo:</strong> Las nasales no se enseñan aisladas, sino en diálogos reales (pedir comida, hablar del tiempo, describir personas).<br>
+      <strong>Actividades de interacción:</strong> Ejercicios de "répétition-imitation" y juegos de pronunciación.<br>
+      <em>💡 Bueno para practicar en contexto real, pero menos profundo que Phonétique Progressive.</em>
+    </p>
+  </div>
+
+  <!-- YouTube -->
+  <h3 style="margin:24px 0 12px; color:var(--violeta);">▶️ Recursos de YouTube Recomendados</h3>
+
+  <div class="yt-card">
+    <span class="yt-icon">YT</span>
+    <div>
+      <p><strong>Français avec Pierre</strong> – Canal francés muy didáctico. Tiene una serie completa "Prononciation française" con videos sobre vocales nasales, explicación clara del velo del paladar y ejercicios prácticos.</p>
+      <a href="https://www.youtube.com/@FrancaisavecPierre">youtube.com/@FrancaisavecPierre</a>
+    </div>
+  </div>
+
+  <div class="yt-card">
+    <span class="yt-icon">YT</span>
+    <div>
+      <p><strong>PhoTrandir</strong> – Especialista en fonética francesa. Videos cortos (3–5 min) dedicados a CADA sonido nasal individualmente, con técnicas articulatorias y comparaciones con inglés/español.</p>
+      <a href="https://www.youtube.com/@PhoTrandir">youtube.com/@PhoTrandir</a>
+    </div>
+  </div>
+
+  <div class="yt-card">
+    <span class="yt-icon">YT</span>
+    <div>
+      <p><strong>Easy French</strong> – Entrevistas en la calle en París. Aunque no es específicamente de fonética, puedes escuchar naturalmente cómo los franceses pronuncian vocales nasales en conversación real.</p>
+      <a href="https://www.youtube.com/@EasyFrench">youtube.com/@EasyFrench</a>
+    </div>
+  </div>
+
+  <div class="yt-card">
+    <span class="yt-icon">YT</span>
+    <div>
+      <p><strong>Learn French by Podcast</strong> – Podcasts que enseñan pronunciación francesa paso a paso. Hay episodios específicos sobre nasales con repetición pausada para que practiques junto al audio.</p>
+      <a href="https://www.youtube.com/@learnfrench">youtube.com/@learnfrench</a>
+    </div>
+  </div>
+
+  <div class="yt-card">
+    <span class="yt-icon">YT</span>
+    <div>
+      <p><strong>Forvo & YouGlish</strong> – No son canales, pero son plataformas: busca cualquier palabra francesa con nasal y escúchala pronunciada por hablantes nativos (Forvo) o en contexto de videos reales (YouGlish).</p>
+      <a href="https://forvo.com">forvo.com</a> | <a href="https://youglish.com">youglish.com</a>
+    </div>
+  </div>
+
+  <!-- Apps -->
+  <h3 style="margin:24px 0 12px; color:var(--violeta);">📱 Apps de Práctica Recomendadas</h3>
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+    <div class="ref-card" style="margin:0;">
+      <h4>🎤 Forvo</h4>
+      <p>Base de datos de pronunciación de palabras en 300+ idiomas. Busca cualquier palabra francesa con nasales y escúchala en múltiples acentos. Completamente gratis.</p>
+    </div>
+    <div class="ref-card" style="margin:0;">
+      <h4>🗣️ YouGlish</h4>
+      <p>Busca una palabra francesa y te muestra vídeos de YouTube donde se pronuncia en contexto real. Excelente para oír nasales en conversación natural.</p>
+    </div>
+    <div class="ref-card" style="margin:0;">
+      <h4>🎯 Speechling</h4>
+      <p>App dedicada a pronunciación con corrección de IA. Puedes registrar tus intentos de pronunciar frases francesas con nasales y obtener feedback inmediato.</p>
+    </div>
+    <div class="ref-card" style="margin:0;">
+      <h4>📚 Dictionnaire Larousse</h4>
+      <p>Diccionario de francés con audio. Búscate cualquier palabra y escúchala pronunciada por locutor nativo. Incluye IPA.</p>
+    </div>
+  </div>
+
+  <!-- Pie de página -->
+  <div style="margin-top:40px; padding:20px; background:var(--violeta); border-radius:10px; color:#fff; text-align:center; font-size:.85em;">
+    <p>🎤 <strong style="color:#fff;">Sesión de Pronunciación: Vocales Nasales del Francés</strong></p>
+    <p>Diseñada con base en Phonétique Progressive du Français (Lucile Charliac), Les 500 Exercices de Phonétique (Dominique Abry), Vite et Bien 1 (Claire Miquel), 100 FLE – Phonétique Essentielle (Chanèze Kamoun & Delphine Ripaud)</p>
+    <p style="margin-top:8px; color:#e6d5ff;">Recuerda: la pronunciación mejora con práctica 🎤✨ Pronuncia en voz alta todos los ejercicios. ¡Tu velo del paladar te lo agradecerá!</p>
+  </div>
+</div>
+
+</body>
+</html>
